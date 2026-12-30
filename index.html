@@ -2,6 +2,7 @@
 <html lang="en" dir="rtl">
 
 <head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,46 +14,90 @@
 height: 10000px;">
 
   <!-- start project -->
-  <div class="wrapper w-full bg-[#e9e9e9]">
+  <div class="wrapper w-full h-full bg-[#e9e9e9] ">
 
     <!-- start header -->
     <header>
 
-      <div class="header max-w-full h-28 bg-[#292929] fixed w-full">
+      <div class="header
+      2xl:h-28
+      xl:h-28
+      lg:h-28
+      md:h-38.75
+      sm:h-35.75
+      max-sm:h-28.5
+       shadow-md max-w-[1600px] bg-[#292929] block" style="margin-inline: auto;">
 
-        <div class="header-center flex justify-center gap-14.5">
+        <div class="header-center 
+        2xl:right-12 2xl:gap-14.5 2xl:flex-row
+        xl:left-12 xl:gap-8.75 xl:flex-row
+        lg:left-9 lg:gap-8 lg:flex-row
+        md:flex-col md:top-2 md:gap-6.5
+        sm:flex-col sm:top-2 sm:gap-3.75
+        max-sm:flex-col
+        relative flex justify-center ">
 
           <!--start icon -->
-          <div class="header-icon flex items-center justify-center w-55.45 h-28">
-            <img class="w-37.5 h-22.25" src="./src/images/logo-golestan-web-1.webp" alt="">
+          <div class="header-icon flex
+
+          items-center justify-center w-55.45 h-20
+          ">
+            <img class="w-37.5 h-22.25
+            max-sm:w-[101.11px] max-sm:h-15
+            " src="./src/images/logo-golestan-web-1.webp" alt="">
           </div>
           <!--end icon -->
 
+          <div class="header-menu-burger
+          2xl:hidden
+          xl:hidden
+          lg:hidden
+          md:h-10.5
+          sm:h-10.5
+          max-sm:h-9
+          w-full 
+          flex items-end" style="padding: 0 12px 7px 0;">
+            <i style="font-size:25px; color:#bdbdbd" class="fa">&#xf0c9;</i>
+          </div>
+
           <!-- start menu -->
 
-          <div class="header-menu w-221.8 h-27.25">
-            <div class="headre-menu-nav flex h-28 items-center flex-wrap gap-5">
-              <a class="transition-all duration-[0.4s] hover:text-white  text-white font-[13px]" href="#">صفحه اصلی</a>
+          <div class="header-menu flex items-center 
+          2xl:w-[57%] 2xl:flex
+          xl:w-[60%] xl:flex
+          lg:w-[70%] lg:flex
+          md:hidden
+          sm:hidden
+          max-sm:hidden
+          h-27.25">
+            <div class="headre-menu-nav flex h-18  items-center flex-wrap gap-5">
+              <a class="transition-all duration-[0.4s] hover:text-white  text-white text-[15px]" href="#">صفحه اصلی</a>
               <span class="w-px h-7.5 bg-[#4D4D52]"></span>
-              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white font-[13px]"
-                href="#">شرکت گلستان</a>
+              <a class="transition-all ml-8 duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
+                href="#">شرکت گلستان
+                <i class="fa fa-caret-down" style="font-size:12px"></i>
+              </a>
               <span class="w-px h-7.5 bg-[#4D4D52]"></span>
-              <a class="transition-all flex duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white font-[13px]"
-                href="#">محصولات</a>
+              <a class="transition-all ml-8 duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
+                href="#">محصولات
+                <i class="fa fa-caret-down" style="font-size:12px"></i>
+              </a>
               <span class="w-px h-7.5 bg-[#4D4D52]"></span>
-              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white font-[13px]"
-                href="#">وبلاگ</a>
+              <a class="transition-all ml-8 duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
+                href="#">وبلاگ
+                <i class="fa fa-caret-down" style="font-size:12px"></i>
+              </a>
               <span class="w-px h-7.5 bg-[#4D4D52]"></span>
-              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white font-[13px]"
+              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
                 href="#">قرغه کشی</a>
               <span class="w-px h-7.5 bg-[#4D4D52]"></span>
-              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white font-[13px]"
+              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
                 href="#">استخدام</a>
               <span class="w-px h-7.5 bg-[#4D4D52]"></span>
-              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white font-[13px]"
+              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
                 href="#">تماس با ما</a>
               <span class="w-px h-7.5 bg-[#4D4D52]"></span>
-              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white font-[13px]"
+              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
                 href="#">EN</a>
             </div>
           </div>
