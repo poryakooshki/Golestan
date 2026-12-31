@@ -16,6 +16,7 @@
     --color-mauve-500: oklch(54.2% 0.034 322.5);
     --color-white: #fff;
     --spacing: 0.25rem;
+    --container-md: 28rem;
     --font-weight-bold: 700;
     --radius-lg: 0.5rem;
     --radius-xl: 0.75rem;
@@ -588,6 +589,9 @@
     .lg\:w-\[70\%\] {
       width: 70%;
     }
+    .lg\:w-md {
+      width: var(--container-md);
+    }
     .lg\:flex-row {
       flex-direction: row;
     }
@@ -641,6 +645,9 @@
     .xl\:w-\[60\%\] {
       width: 60%;
     }
+    .xl\:w-md {
+      width: var(--container-md);
+    }
     .xl\:flex-row {
       flex-direction: row;
     }
@@ -675,6 +682,9 @@
     }
     .\32 xl\:w-\[57\%\] {
       width: 57%;
+    }
+    .\32 xl\:w-md {
+      width: var(--container-md);
     }
     .\32 xl\:flex-row {
       flex-direction: row;
