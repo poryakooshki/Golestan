@@ -677,6 +677,9 @@
     .\32 xl\:h-102\.5 {
       height: calc(var(--spacing) * 102.5);
     }
+    .\32 xl\:h-114 {
+      height: calc(var(--spacing) * 114);
+    }
     .\32 xl\:w-113\.75 {
       width: calc(var(--spacing) * 113.75);
     }
