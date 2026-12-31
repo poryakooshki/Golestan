@@ -1,0 +1,15 @@
+@font-face {
+    font-family: "sans";
+    src:
+        url("../fonts/IRANSansXV-Regular.woff2") format("woff2"),
+        url("../fonts/IRANSansXV-Regular.woff") format("woff"),
+        url("../fonts/IRANSansXV-Regular.ttf") format("truetype"),
+        url("../fonts/IRANSansXV-Regular.eot");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --font-sans: sans;
+}

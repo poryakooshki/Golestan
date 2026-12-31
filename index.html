@@ -14,19 +14,22 @@
 height: 10000px;">
 
   <!-- start project -->
-  <div class="wrapper w-full h-full bg-[#e9e9e9] ">
+  <div class="wrapper w-full h-fit absolute bg-[#e9e9e9] ">
 
     <!-- start header -->
     <header>
-
       <div class="header
-      2xl:h-28
-      xl:h-28
-      lg:h-28
-      md:h-38.75
-      sm:h-35.75
-      max-sm:h-28.5
-       shadow-md max-w-[1600px] bg-[#292929] block" style="margin-inline: auto;">
+        fixed top-0
+        left-1/2 -translate-x-1/2
+        w-full max-w-[1600px]
+        z-50
+        2xl:h-28
+        xl:h-28
+        lg:h-28
+        md:h-38.75
+        sm:h-35.75
+        max-sm:h-28.5
+        shadow-md bg-[#292929] block">
 
         <div class="header-center 
         2xl:right-12 2xl:gap-14.5 2xl:flex-row
@@ -73,17 +76,17 @@ height: 10000px;">
             <div class="headre-menu-nav flex h-18  items-center flex-wrap gap-5">
               <a class="transition-all duration-[0.4s] hover:text-white  text-white text-[15px]" href="#">صفحه اصلی</a>
               <span class="w-px h-7.5 bg-[#4D4D52]"></span>
-              <a class="transition-all ml-8 duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
+              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
                 href="#">شرکت گلستان
                 <i class="fa fa-caret-down" style="font-size:12px"></i>
               </a>
               <span class="w-px h-7.5 bg-[#4D4D52]"></span>
-              <a class="transition-all ml-8 duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
+              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
                 href="#">محصولات
                 <i class="fa fa-caret-down" style="font-size:12px"></i>
               </a>
               <span class="w-px h-7.5 bg-[#4D4D52]"></span>
-              <a class="transition-all ml-8 duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
+              <a class="transition-all duration-[0.4s] text-[#afb2b4] hover:text-white  active:text-white text-[15px]"
                 href="#">وبلاگ
                 <i class="fa fa-caret-down" style="font-size:12px"></i>
               </a>
@@ -110,10 +113,91 @@ height: 10000px;">
 
     </header>
     <!-- end header -->
+    <!-- ================================================== -->
     <!-- start main -->
     <main>
 
-      <div class="main"></div>
+      <div class="main 
+      2xl:mt-28
+      xl:mt-28
+      lg:mt-28
+      md:mt-38.75
+      sm:mt-35.75
+      max-sm:mt-28.5
+      h-fit
+      mx-auto
+      max-w-[1600px]
+      shadow-xl
+      ">
+        <!-- start banner -->
+        <div class="banner
+        bg-[linear-gradient(190deg,#FBFBFB_0%,#D2D2D2_100%)]
+        2xl:h-102.5
+        xl:h-114.25
+        lg:h-114.25
+        md:h-101
+        sm:h-155.5
+        max-sm:h-163
+        ">
+
+          <div class="banner-center
+          max-sm:flex-col max-sm:ml-0
+          flex h-full items-center justify-center 
+          2xl:ml-40 2xl:flex-row
+          xl:ml-20 xl:flex-row
+          lg:justify-evenly lg:flex-row
+          md:flex-row
+          sm:flex-col sm:items-start sm:px-12
+          max-sm:items-start max-sm:px-12
+          ">
+
+            <div class="banner-content
+          flex flex-col justify-center items-start gap-4.5
+          w-125
+          md:w-86.25
+          sm:w-full
+          max-sm:w-full
+          h-full">
+
+              <h1 class="text-[30px] text-[#ff0000] font-300">قرعه‌کشی ویژه مصرف‌کنندگان</h1>
+              <h2 class="font-sans text-[20px] text-[#58595b] ">قرعه‌کشی چای و ناتس گلستان</h2>
+              <p class="font-sans
+              2xl:w-113.75
+              xl:w-113.75
+              lg:w-113.75
+              md:w-75.5
+              sm:w-68.5
+              max-sm:w-62.75
+              leading-8 text-[16px] text-[#898989]">با خرید محصولات چای و ناتس گلستان، کد
+                روی بسته را
+                به شماره
+                30007405 ارسال کنید و در
+                قرعه‌کشی‌های
+                دوره‌ای ما شرکت کنید.</p>
+              <a class="
+              px-5 py-2 w-34 border border-[#C8C8C8]
+               bg-[#ffffff] rounded-lg text-[15px] text-[#7c7e7d]" href="#">اطلاعات بیشتر</a>
+            </div>
+
+
+            <div class="banner-image 
+            xl:relative xl:right-20
+            max-sm:w-75
+            h-full flex items-center mr-8">
+              <img class="
+              w-75 h-75
+              " src="./src/images/tea-box-1.png" alt="">
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- END banner -->
+      </div>
+
+
+
 
     </main>
 
