@@ -2,5 +2,20 @@
     user-select: none;
 }
 
-@import url(./font.css);
+@import 'animate.css';
+
 @import "tailwindcss";
+
+@import url(../src/css/font.css);
+
+@font-face {
+    font-family: Sans;
+    src: url("../fonts/IRANSansXV-Regular.woff2");
+    src: url("../fonts/IRANSansXV-Regular.woff");
+    src: url("../fonts/IRANSansXV-Regular.ttf");
+    src: url("../fonts/IRANSansXV-Regular.eot");
+}
+
+@theme {
+    --font-sans: Sans;
+}
